@@ -424,7 +424,8 @@ elif page == "Credit Analysis":
                 "Contribution", ascending=False
             ),
             use_container_width=True,
-            hide_index=True
+            hide_index=True,
+            theme="light"
         )
 
         report = importance.to_csv(index=False).encode("utf-8")
