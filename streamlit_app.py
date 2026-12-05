@@ -130,6 +130,20 @@ hr {
     border-color: #CBD5E1 !important;
 }
 
+/* FIX 1: RECOMMENDATION TEXT */
+[data-testid="stAlert"] p,
+[data-testid="stAlert"] div {
+    color: #FFFFFF !important;
+    opacity: 1 !important;
+}
+
+/* FIX 2: SIDEBAR NAVIGATION LABEL */
+[data-testid="stSidebar"] [data-testid="stWidgetLabel"],
+[data-testid="stSidebar"] [data-testid="stWidgetLabel"] p {
+    color: #FFFFFF !important;
+    opacity: 1 !important;
+}
+
 </style>
 """, unsafe_allow_html=True)
 
