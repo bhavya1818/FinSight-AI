@@ -15,38 +15,124 @@ st.set_page_config(
     layout="wide"
 )
 
+
 # DESIGN
 st.markdown("""
 <style>
+
+/* MAIN BACKGROUND */
 .stApp {
     background-color: #F4F7FC;
     color: #172554;
 }
+
+/* GENERAL TEXT */
+.stApp p,
+.stApp label,
+.stApp span,
+.stApp li {
+    color: #263750;
+}
+
+/* HEADINGS */
+.stApp h1,
+.stApp h2,
+.stApp h3,
+.stApp h4 {
+    color: #173B75 !important;
+}
+
+/* SIDEBAR */
 [data-testid="stSidebar"] {
     background-color: #101B35;
 }
+
 [data-testid="stSidebar"] * {
-    color: white !important;
+    color: #FFFFFF !important;
 }
+
+/* MAIN TITLE */
 .main-title {
     font-size: 44px;
     font-weight: 800;
-    color: #173B75;
+    color: #173B75 !important;
 }
+
 .subtitle {
-    color: #64748B;
+    color: #64748B !important;
     font-size: 17px;
 }
+
+/* METRIC LABELS */
+[data-testid="stMetricLabel"],
+[data-testid="stMetricLabel"] p {
+    color: #475569 !important;
+    opacity: 1 !important;
+}
+
+/* METRIC VALUES */
+[data-testid="stMetricValue"],
+[data-testid="stMetricValue"] div {
+    color: #173B75 !important;
+    opacity: 1 !important;
+}
+
+/* INPUT LABELS */
+[data-testid="stWidgetLabel"],
+[data-testid="stWidgetLabel"] p {
+    color: #263750 !important;
+    opacity: 1 !important;
+}
+
+/* INPUT BOXES */
+.stNumberInput input,
+.stTextInput input {
+    background-color: #FFFFFF !important;
+    color: #172554 !important;
+    border: 1px solid #CBD5E1 !important;
+}
+
+/* SLIDERS */
+.stSlider label,
+.stSlider [data-testid="stWidgetLabel"] {
+    color: #263750 !important;
+}
+
+/* BUTTONS */
 .stButton > button {
-    background-color: #2563EB;
-    color: white;
+    background-color: #2563EB !important;
+    color: #FFFFFF !important;
     border-radius: 9px;
     width: 100%;
     border: none;
     padding: 12px;
+    font-weight: 600;
 }
+
+.stButton > button p {
+    color: #FFFFFF !important;
+}
+
+/* DOWNLOAD BUTTON */
+.stDownloadButton > button {
+    background-color: #2563EB !important;
+    color: #FFFFFF !important;
+    border: none;
+    border-radius: 9px;
+}
+
+.stDownloadButton > button p {
+    color: #FFFFFF !important;
+}
+
+/* DIVIDERS */
+hr {
+    border-color: #CBD5E1 !important;
+}
+
 </style>
 """, unsafe_allow_html=True)
+
 
 
 # TRAIN AI MODEL
