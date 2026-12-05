@@ -130,18 +130,18 @@ hr {
     border-color: #CBD5E1 !important;
 }
 
-/* FIX 1: RECOMMENDATION TEXT */
-[data-testid="stAlert"] p,
-[data-testid="stAlert"] div {
+/* FIX 1: RECOMMENDATION MESSAGE */
+[data-testid="stAlert"] * {
     color: #FFFFFF !important;
     opacity: 1 !important;
+    -webkit-text-fill-color: #FFFFFF !important;
 }
 
-/* FIX 2: SIDEBAR NAVIGATION LABEL */
-[data-testid="stSidebar"] [data-testid="stWidgetLabel"],
-[data-testid="stSidebar"] [data-testid="stWidgetLabel"] p {
+/* FIX 2: SIDEBAR NAVIGATION HEADING */
+[data-testid="stSidebar"] [data-testid="stWidgetLabel"] * {
     color: #FFFFFF !important;
     opacity: 1 !important;
+    -webkit-text-fill-color: #FFFFFF !important;
 }
 
 </style>
