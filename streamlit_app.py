@@ -394,7 +394,11 @@ elif page == "Credit Analysis":
         }).sort_values("Contribution")
 
         fig, ax = plt.subplots(figsize=(9, 5))
-
+        fig.patch.set_facecolor("#FFFFFF")
+        ax.set_facecolor("#FFFFFF")
+        ax.tick_params(axis="both", colors="#172554")
+        ax.xaxis.label.set_color("#172554")
+        ax.title.set_color("#173B75")
         colors = [
             "#16A34A" if x > 0 else "#DC2626"
             for x in importance["Contribution"]
